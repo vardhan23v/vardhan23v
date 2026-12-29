@@ -128,6 +128,13 @@ generative AI, from streaming LLM chat and tool-calling agents to multi-agent an
   </picture>
 </p>
 
+
+## Current focus
+
+I'm exploring **AgentResilience**: a fault-tolerant runtime for coding agents that recovers interrupted, multi-step engineering work without leaving repositories or execution state inconsistent. The focus is transaction-aware recovery, safe resumption and independent verification—not just restoring a chat transcript.
+
+I'm also building and maintaining developer tooling, including **OpenScrape**, a lightweight web retrieval and scraping tool designed around fast startup, low resource use and opt-in capabilities.
+
 ## Technology stack
 
 <table>
