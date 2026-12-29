@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Decorative Starry Night starfield pattern">
+  <defs>
+    <linearGradient id="fieldBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060d1f"/>
+      <stop offset="50%" stop-color="#0f2048"/>
+      <stop offset="100%" stop-color="#060d1f"/>
+    </linearGradient>
+    <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#060d1f" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .s1 { animation: pulse 4s ease-in-out infinite; }
+      .s2 { animation: pulse 5.5s ease-in-out 1.5s infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .s1, .s2 { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="120" fill="url(#fieldBg)" rx="8"/>
+  <path d="M 0 68 Q 300 32 600 68 T 1200 58" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.3"/>
+  <path d="M 0 78 Q 350 98 700 54 T 1200 74" fill="none" stroke="#fde047" stroke-width="1.2" opacity="0.35"/>
+  <g class="s1">
+    <circle cx="150" cy="42" r="10" fill="url(#dotGlow)"/>
+    <circle cx="150" cy="42" r="2.2" fill="#fffbeb"/>
+    <circle cx="540" cy="36" r="12" fill="url(#dotGlow)"/>
+    <circle cx="540" cy="36" r="2.5" fill="#fef08a"/>
+    <circle cx="980" cy="44" r="10" fill="url(#dotGlow)"/>
+    <circle cx="980" cy="44" r="2.2" fill="#fffbeb"/>
+  </g>
+  <g class="s2">
+    <circle cx="340" cy="84" r="9" fill="url(#dotGlow)"/>
+    <circle cx="340" cy="84" r="2" fill="#fde047"/>
+    <circle cx="780" cy="82" r="11" fill="url(#dotGlow)"/>
+    <circle cx="780" cy="82" r="2.2" fill="#fffbeb"/>
+  </g>
+  <circle cx="240" cy="28" r="1.2" fill="#cbd5e1" opacity="0.6"/>
+  <circle cx="660" cy="92" r="1.4" fill="#fde047" opacity="0.5"/>
+  <circle cx="880" cy="26" r="1.2" fill="#cbd5e1" opacity="0.6"/>
+  <circle cx="1110" cy="78" r="1.5" fill="#fde047" opacity="0.6"/>
+</svg>
