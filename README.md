@@ -117,6 +117,22 @@ generative AI, from streaming LLM chat and tool-calling agents to multi-agent an
       <p><a href="https://github.com/vardhan23v/chitchain"><img src="https://img.shields.io/badge/Source-1E293B?style=flat-square&logo=github&logoColor=white" alt="ChitChain source code"></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vardhan23v/openscrape">OpenScrape</a></h3>
+      <p>A local-first web retrieval and extraction engine for AI agents, exposed through MCP and designed to fetch fresh content without requiring a hosted scraping service.</p>
+      <p><b>Engineering focus:</b> HTTP-first retrieval with a local Playwright fallback, bounded crawling, structured extraction, SSRF protections, and stateless request handling.</p>
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/MCP-6A5ACD?style=flat-square" alt="Model Context Protocol"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"></p>
+      <p><a href="https://github.com/vardhan23v/openscrape">Source and technical documentation</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vardhan23v/AgentResilience">AgentResilience</a></h3>
+      <p>A fault-tolerant recovery toolkit for AI coding agents, built around a durable journal, checkpoints, consistency analysis and controlled restoration.</p>
+      <p><b>Engineering focus:</b> Hash-chained journal records, intent-before-effect operation tracking, crash fault-injection tests, path and symlink safety, and explicit handling of uncertain external operations.</p>
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Node_Test_Runner-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node test runner"></p>
+      <p><a href="https://github.com/vardhan23v/AgentResilience">Source and architecture</a></p>
+    </td>
+  </tr>
 </table>
 
 <p align="center"><a href="https://github.com/vardhan23v?tab=repositories">Browse all repositories →</a></p>
