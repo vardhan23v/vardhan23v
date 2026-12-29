@@ -30,6 +30,7 @@ I am a computer science student and software engineer focused on building comple
 - **[AgentResilience](https://github.com/vardhan23v/AgentResilience)** — Designing fault-tolerant recovery infrastructure for AI coding agents using a durable journal, incremental checkpoints, crash detection, and transaction-aware recovery so interrupted multi-step work resumes safely without blind-retrying uncertain external operations.
 - **[OpenScrape](https://github.com/vardhan23v/openscrape)** — Maintaining a stateless, self-hosted MCP web scraping server for AI agents (ChatGPT, Claude, Cursor) with HTTP-first scraping, crawling, sitemap discovery, structured extraction, and local Playwright screenshots.
 - **[CareSim AI](https://github.com/vardhan23v/caresim-ai)** — Exploring voice and text communication training simulations with LangGraph and Gemini.
+- **[Curated AI & Engineering Index](https://github.com/vardhan23v/stardd-stuff-)** — Actively tracking and applying agentic engineering methodologies, skill frameworks, and design/security audit tooling across my projects.
 
 <p align="center">
   <img src="assets/profile/divider.svg" width="100%" alt="">
