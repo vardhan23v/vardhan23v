@@ -95,30 +95,6 @@ generative AI, from streaming LLM chat and tool-calling agents to multi-agent an
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vardhan23v/vardhan23v/main/assets/kicker-skyline-dark.svg">
-        <img src="https://raw.githubusercontent.com/vardhan23v/vardhan23v/main/assets/kicker-skyline-light.svg"  alt="Full-stack">
-      </picture>
-      <h3><a href="https://github.com/vardhan23v/skyline_student-association">Skyline Student Association</a></h3>
-      <p>Runs a student club from one platform: memberships and dues, event tickets, a merch shop, fundraisers and announcements.</p>
-      <p><b>Key feature:</b> QR ticket check-in at the door and an append-only finance ledger for admins, in one TypeScript codebase deployed on Railway.</p>
-      <p><img src="https://img.shields.io/badge/React-DBEAFE?style=flat-square&logo=react&logoColor=0369A1" alt="React"> <img src="https://img.shields.io/badge/TypeScript-DBEAFE?style=flat-square&logo=typescript&logoColor=0369A1" alt="TypeScript"> <img src="https://img.shields.io/badge/Express-DBEAFE?style=flat-square&logo=express&logoColor=0369A1" alt="Express"> <img src="https://img.shields.io/badge/MySQL-DBEAFE?style=flat-square&logo=mysql&logoColor=0369A1" alt="MySQL"> <img src="https://img.shields.io/badge/Vitest-DBEAFE?style=flat-square&logo=vitest&logoColor=0369A1" alt="Vitest"> <img src="https://img.shields.io/badge/Playwright-DBEAFE?style=flat-square" alt="Playwright"></p>
-      <p><a href="https://github.com/vardhan23v/skyline_student-association"><img src="https://img.shields.io/badge/Source-1E293B?style=flat-square&logo=github&logoColor=white" alt="Skyline source code"></a> <a href="https://skyline-student-association.up.railway.app"><img src="https://img.shields.io/badge/Live_demo-0369A1?style=flat-square" alt="Skyline live demo"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vardhan23v/vardhan23v/main/assets/kicker-chitchain-dark.svg">
-        <img src="https://raw.githubusercontent.com/vardhan23v/vardhan23v/main/assets/kicker-chitchain-light.svg"  alt="Web3 and AI">
-      </picture>
-      <h3><a href="https://github.com/vardhan23v/chitchain">ChitChain</a></h3>
-      <p>A testnet chit-fund prototype where the pot and collateral sit in a smart contract instead of with one organiser.</p>
-      <p><b>Key feature:</b> An AI risk engine prices collateral and an agent can bid for members. Built in 24 hours for the MST × NEWRRO Buildathon 2026.</p>
-      <p><img src="https://img.shields.io/badge/Next.js-DBEAFE?style=flat-square&logo=nextdotjs&logoColor=0369A1" alt="Next.js"> <img src="https://img.shields.io/badge/Solidity-DBEAFE?style=flat-square&logo=solidity&logoColor=0369A1" alt="Solidity"> <img src="https://img.shields.io/badge/Hardhat-DBEAFE?style=flat-square" alt="Hardhat"> <img src="https://img.shields.io/badge/Express-DBEAFE?style=flat-square&logo=express&logoColor=0369A1" alt="Express"> <img src="https://img.shields.io/badge/FastAPI-DBEAFE?style=flat-square&logo=fastapi&logoColor=0369A1" alt="FastAPI"> <img src="https://img.shields.io/badge/CrewAI-DBEAFE?style=flat-square&logo=crewai&logoColor=0369A1" alt="CrewAI"></p>
-      <p><a href="https://github.com/vardhan23v/chitchain"><img src="https://img.shields.io/badge/Source-1E293B?style=flat-square&logo=github&logoColor=white" alt="ChitChain source code"></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/vardhan23v/openscrape">OpenScrape</a></h3>
       <p>A local-first web retrieval and extraction engine for AI agents, exposed through MCP and designed to fetch fresh content without requiring a hosted scraping service.</p>
       <p><b>Engineering focus:</b> HTTP-first retrieval with a local Playwright fallback, bounded crawling, structured extraction, SSRF protections, and stateless request handling.</p>
