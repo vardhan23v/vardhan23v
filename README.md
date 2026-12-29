@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="assets/profile/starry-night-hero.svg" width="100%" alt="Sree Vardhan V — Full-Stack Engineer and Generative AI Builder, Starry Night inspired hero illustration">
+  <a href="https://vardhan-v-portfilo.vercel.app/">
+    <img src="assets/profile/starry-night-hero.svg" width="100%" alt="Sree Vardhan V — Full-Stack Engineer and Generative AI Builder, Starry Night inspired hero illustration">
+  </a>
 </p>
 
 <p align="center">
   <a href="https://vardhan-v-portfilo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=googlechrome&logoColor=fde047" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/vardhan-v23/"><img src="https://img.shields.io/badge/LinkedIn-0c1b3d?style=flat-square&logo=linkedin&logoColor=93c5fd" alt="LinkedIn"></a>
-  <a href="mailto:nnm24cs285@nmamit.in"><img src="https://img.shields.io/badge/Email-0c1b3d?style=flat-square&logo=gmail&logoColor=fde047" alt="Email nnm24cs285@nmamit.in"></a>
+  <a href="mailto:23vvardhan@gmail.com"><img src="https://img.shields.io/badge/Email-0c1b3d?style=flat-square&logo=gmail&logoColor=fde047" alt="Email 23vvardhan@gmail.com"></a>
   <a href="https://github.com/vardhan23v"><img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=f8fafc" alt="GitHub"></a>
 </p>
 
@@ -141,7 +143,7 @@ I am always glad to discuss full-stack engineering, agentic AI systems, or open-
 
 - **Portfolio:** [vardhan-v-portfilo.vercel.app](https://vardhan-v-portfilo.vercel.app/)
 - **LinkedIn:** [linkedin.com/in/vardhan-v23](https://www.linkedin.com/in/vardhan-v23/)
-- **Email:** [nnm24cs285@nmamit.in](mailto:nnm24cs285@nmamit.in)
+- **Email:** [23vvardhan@gmail.com](mailto:23vvardhan@gmail.com)
 - **GitHub:** [github.com/vardhan23v](https://github.com/vardhan23v)
 
 <p align="center">
