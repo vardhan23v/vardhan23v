@@ -1,21 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Sree Vardhan V — Starry Night Developer Portfolio Hero</title>
-  <desc id="hero-desc">An original Van Gogh Starry Night inspired illustration with swirling cobalt and gold celestial currents, glowing stars, a crescent moon, and rolling night hills, introducing Sree Vardhan V, Full-Stack Engineer and Generative AI Builder.</desc>
+  <desc id="hero-desc">An original Van Gogh Starry Night inspired illustration with 3D atmospheric depth, swirling cobalt and gold celestial currents, glowing stars, a 3D-lit crescent moon, and layered rolling night hills.</desc>
 
   <defs>
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050b1a"/>
+      <stop offset="0%" stop-color="#040814"/>
       <stop offset="45%" stop-color="#0c1b3d"/>
       <stop offset="80%" stop-color="#152d5e"/>
-      <stop offset="100%" stop-color="#0a1633"/>
+      <stop offset="100%" stop-color="#08122b"/>
     </linearGradient>
 
     <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
       <stop offset="30%" stop-color="#f59e0b" stop-opacity="0.45"/>
-      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#0c1b3d" stop-opacity="0"/>
     </radialGradient>
+
+    <linearGradient id="moon3D" x1="20%" y1="10%" x2="90%" y2="90%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="55%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
 
     <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fffbeb" stop-opacity="1"/>
@@ -26,7 +32,7 @@
 
     <linearGradient id="swirlGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#fde047" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#fde047" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.1"/>
     </linearGradient>
 
@@ -36,16 +42,39 @@
       <stop offset="100%" stop-color="#1e40af" stop-opacity="0.15"/>
     </linearGradient>
 
-    <linearGradient id="hillGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#071024"/>
-      <stop offset="100%" stop-color="#030712"/>
+    <linearGradient id="farHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#132957"/>
+      <stop offset="100%" stop-color="#091533"/>
     </linearGradient>
+
+    <linearGradient id="midHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a1633"/>
+      <stop offset="100%" stop-color="#040917"/>
+    </linearGradient>
+
+    <linearGradient id="nearHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050b1a"/>
+      <stop offset="100%" stop-color="#02050d"/>
+    </linearGradient>
+
+    <filter id="depthShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
 
     <style>
       .twinkle-a { animation: twinkle 4.5s ease-in-out infinite; }
       .twinkle-b { animation: twinkle 6.2s ease-in-out 1.4s infinite; }
       .twinkle-c { animation: twinkle 5.4s ease-in-out 2.8s infinite; }
-      .drift { animation: drift 14s ease-in-out infinite; }
+      .drift-far { animation: drift 18s ease-in-out infinite; }
+      .drift-near { animation: drift 12s ease-in-out infinite reverse; }
       @keyframes twinkle {
         0%, 100% { opacity: 0.95; }
         50% { opacity: 0.45; }
@@ -55,7 +84,7 @@
         50% { transform: translateX(8px); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .twinkle-a, .twinkle-b, .twinkle-c, .drift { animation: none; }
+        .twinkle-a, .twinkle-b, .twinkle-c, .drift-far, .drift-near { animation: none; }
       }
     </style>
   </defs>
@@ -63,22 +92,25 @@
   <!-- Night Sky Background -->
   <rect width="1200" height="360" fill="url(#skyGrad)" rx="12"/>
 
-  <!-- Subtle Celestial Swirl Currents (Van Gogh Brushstrokes) -->
-  <g class="drift" fill="none" stroke-linecap="round">
-    <path d="M -40 130 C 140 60, 280 190, 460 120 C 620 60, 740 175, 920 110 C 1040 65, 1140 120, 1240 95" stroke="url(#swirlBlue)" stroke-width="14" opacity="0.45"/>
-    <path d="M -20 155 C 160 85, 300 215, 480 145 C 640 85, 760 195, 940 135 C 1060 95, 1150 145, 1240 120" stroke="url(#swirlGold)" stroke-width="4" opacity="0.65"/>
-    <path d="M 120 220 C 280 160, 410 260, 580 195 C 730 140, 860 230, 1040 175 C 1130 148, 1190 170, 1240 160" stroke="url(#swirlBlue)" stroke-width="10" opacity="0.38"/>
-    <path d="M 420 95 C 510 35, 620 135, 710 75 C 780 30, 850 95, 915 65" stroke="url(#swirlGold)" stroke-width="3" opacity="0.5"/>
-    <!-- Central Eddy -->
-    <path d="M 650 150 C 690 110, 760 115, 780 155 C 795 190, 755 225, 715 215 C 680 205, 675 170, 705 155" stroke="#60a5fa" stroke-width="5" opacity="0.45"/>
-    <path d="M 665 152 C 695 122, 745 126, 762 155 C 774 178, 745 204, 718 197" stroke="#fde047" stroke-width="2.5" opacity="0.6"/>
+  <!-- Far Depth Plane: Soft Celestial Currents -->
+  <g class="drift-far" fill="none" stroke-linecap="round">
+    <path d="M -40 130 C 140 60, 280 190, 460 120 C 620 60, 740 175, 920 110 C 1040 65, 1140 120, 1240 95" stroke="url(#swirlBlue)" stroke-width="14" opacity="0.4"/>
+    <path d="M 120 220 C 280 160, 410 260, 580 195 C 730 140, 860 230, 1040 175 C 1130 148, 1190 170, 1240 160" stroke="url(#swirlBlue)" stroke-width="10" opacity="0.35"/>
   </g>
 
-  <!-- Crescent Moon with Halo -->
-  <g transform="translate(1035, 92)">
+  <!-- Mid Depth Plane: Highlighted Gold Currents & Eddy -->
+  <g class="drift-near" fill="none" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M -20 155 C 160 85, 300 215, 480 145 C 640 85, 760 195, 940 135 C 1060 95, 1150 145, 1240 120" stroke="url(#swirlGold)" stroke-width="4" opacity="0.7"/>
+    <path d="M 420 95 C 510 35, 620 135, 710 75 C 780 30, 850 95, 915 65" stroke="url(#swirlGold)" stroke-width="3" opacity="0.55"/>
+    <path d="M 650 150 C 690 110, 760 115, 780 155 C 795 190, 755 225, 715 215 C 680 205, 675 170, 705 155" stroke="#60a5fa" stroke-width="5" opacity="0.5"/>
+    <path d="M 665 152 C 695 122, 745 126, 762 155 C 774 178, 745 204, 718 197" stroke="#fde047" stroke-width="2.5" opacity="0.7"/>
+  </g>
+
+  <!-- 3D-Lit Crescent Moon with Halo -->
+  <g transform="translate(1035, 92)" filter="url(#depthShadow)">
     <circle cx="0" cy="0" r="78" fill="url(#moonGlow)"/>
     <circle cx="0" cy="0" r="46" fill="none" stroke="#fde047" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.45"/>
-    <path d="M 10 -28 A 30 30 0 1 0 28 18 A 24 24 0 1 1 10 -28 Z" fill="#fef08a"/>
+    <path d="M 10 -28 A 30 30 0 1 0 28 18 A 24 24 0 1 1 10 -28 Z" fill="url(#moon3D)"/>
   </g>
 
   <!-- Glowing Stars -->
@@ -107,7 +139,6 @@
       <circle cx="0" cy="0" r="12" fill="url(#starGlow)"/>
       <circle cx="0" cy="0" r="2" fill="#fffbeb"/>
     </g>
-    <!-- Subtle Background Pinpoint Stars -->
     <circle cx="140" cy="52" r="1.5" fill="#e2e8f0" opacity="0.7"/>
     <circle cx="290" cy="40" r="1.2" fill="#fde047" opacity="0.65"/>
     <circle cx="430" cy="48" r="1.6" fill="#e2e8f0" opacity="0.6"/>
@@ -115,14 +146,15 @@
     <circle cx="1095" cy="48" r="1.5" fill="#e2e8f0" opacity="0.7"/>
   </g>
 
-  <!-- Rolling Night Hills & Cypress Silhouette -->
-  <path d="M 0 310 Q 180 278 360 302 T 740 294 T 1060 282 L 1200 296 L 1200 360 L 0 360 Z" fill="url(#hillGrad)"/>
-  <path d="M 0 326 Q 240 305 480 325 T 960 315 L 1200 324 L 1200 360 L 0 360 Z" fill="#020617" opacity="0.85"/>
-  <!-- Stylized Cypress Tree Silhouette on Right -->
-  <path d="M 1115 360 C 1108 310, 1112 245, 1122 210 C 1126 198, 1132 198, 1135 212 C 1143 248, 1146 312, 1140 360 Z" fill="#030712"/>
+  <!-- 3D Layered Rolling Night Hills & Foreground Cypress -->
+  <path d="M 0 286 Q 220 256 440 282 T 880 272 L 1200 284 L 1200 360 L 0 360 Z" fill="url(#farHill)" opacity="0.75"/>
+  <path d="M 0 310 Q 180 278 360 302 T 740 294 T 1060 282 L 1200 296 L 1200 360 L 0 360 Z" fill="url(#midHill)" filter="url(#depthShadow)"/>
+  <path d="M 0 330 Q 240 310 480 328 T 960 318 L 1200 326 L 1200 360 L 0 360 Z" fill="url(#nearHill)"/>
+  <!-- Foreground Cypress Tree Silhouette -->
+  <path d="M 1115 360 C 1108 310, 1112 245, 1122 210 C 1126 198, 1132 198, 1135 212 C 1143 248, 1146 312, 1140 360 Z" fill="#02050d" filter="url(#depthShadow)"/>
 
-  <!-- Editorial Typography -->
-  <g transform="translate(64, 118)">
+  <!-- Editorial Typography with Depth Shadow -->
+  <g transform="translate(64, 118)" filter="url(#depthShadow)">
     <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5" fill="#fde047">
       PORTFOLIO · VARDHAN23V
     </text>

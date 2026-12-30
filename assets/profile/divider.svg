@@ -12,8 +12,25 @@
       <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0"/>
     </radialGradient>
+    <style>
+      .star-pulse { animation: starPulse 4s ease-in-out infinite; transform-origin: 600px 24px; }
+      .wave-shimmer { animation: waveShimmer 7s ease-in-out infinite; }
+      @keyframes starPulse {
+        0%, 100% { opacity: 0.95; transform: scale(1); }
+        50% { opacity: 0.55; transform: scale(0.92); }
+      }
+      @keyframes waveShimmer {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.45; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .star-pulse, .wave-shimmer { animation: none; }
+      }
+    </style>
   </defs>
-  <path d="M 40 24 C 240 8, 420 40, 600 24 C 780 8, 960 40, 1160 24" fill="none" stroke="url(#divWave)" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="600" cy="24" r="14" fill="url(#centerStar)"/>
-  <path d="M 600 14 L 602.5 21.5 L 610 24 L 602.5 26.5 L 600 34 L 597.5 26.5 L 590 24 L 597.5 21.5 Z" fill="#fef08a"/>
+  <path class="wave-shimmer" d="M 40 24 C 240 8, 420 40, 600 24 C 780 8, 960 40, 1160 24" fill="none" stroke="url(#divWave)" stroke-width="2" stroke-linecap="round"/>
+  <g class="star-pulse">
+    <circle cx="600" cy="24" r="14" fill="url(#centerStar)"/>
+    <path d="M 600 14 L 602.5 21.5 L 610 24 L 602.5 26.5 L 600 34 L 597.5 26.5 L 590 24 L 597.5 21.5 Z" fill="#fef08a"/>
+  </g>
 </svg>
